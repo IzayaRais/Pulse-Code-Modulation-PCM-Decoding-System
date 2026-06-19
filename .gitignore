@@ -1,0 +1,11 @@
+# Exclude large bitmap files to prevent GitHub push errors (100MB limit)
+*.bmp
+Figures/Proteous_circuit.bmp
+
+# Proteus workspace session files
+*.workspace
+*.workspace.*
+
+# OS files
+Thumbs.db
+Desktop.ini
